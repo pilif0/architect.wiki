@@ -1,0 +1,2 @@
+- Use `stack`
+- Install `hasktags` through `stack` to support tags in vim
